@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Arham — Graphic Designer, Karachi</title>
+<meta name="description" content="Muhammad Arham is a Karachi-based graphic designer creating social media posts, banners, thumbnails and posters.">
+<meta property="og:title" content="Muhammad Arham — Graphic Designer">
+<meta property="og:description" content="Social media posts, banners, thumbnails and posters. Available for freelance work.">
+<meta property="og:image" content="assets/images/arham-portrait.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2463;--ink:#14213D;--blue:#2F6BFF;--sky:#DCE6FF;--paper:#F4F6FB;--white:#fff;--mut:#55627A;--r:28px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 17px/1.65 'DM Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif,'DM Sans',sans-serif;line-height:1.02;letter-spacing:-.025em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin:auto}
+section{padding:clamp(72px,10vw,128px) 0}
+h2{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:800;color:var(--navy);margin-bottom:20px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--navy);transition:transform .2s,background .2s,color .2s}
+.btn.fill{background:var(--navy);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.btn.fill:hover{background:var(--blue);border-color:var(--blue)}
+.btn.line:hover{background:var(--navy);color:#fff}
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:20;background:rgba(244,246,251,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(10,36,99,.08)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:800 1.35rem 'Bricolage Grotesque',system-ui,sans-serif;text-decoration:none;color:var(--navy)}
+.logo i{color:var(--blue);font-style:normal}
+.links{display:flex;gap:28px;align-items:center}
+.links a{text-decoration:none;font-weight:500;color:var(--mut);transition:color .2s}
+.links a:hover{color:var(--navy)}
+.links .cv{background:var(--navy);color:#fff;padding:9px 18px;border-radius:999px;font-weight:700}
+.links .cv:hover{background:var(--blue);color:#fff}
+.burger{display:none;background:none;border:2px solid var(--navy);color:var(--navy);border-radius:999px;padding:7px 16px;font:700 .95rem 'DM Sans';cursor:pointer}
+/* hero */
+.hero{padding:112px 0 56px;min-height:100svh;display:flex;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,72px);align-items:center}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid rgba(10,36,99,.12);font-weight:500;font-size:.92rem;margin-bottom:26px}
+.tag i{width:9px;height:9px;border-radius:50%;background:#1DB954}
+.hero h1{font-size:clamp(3.2rem,8.6vw,7.4rem);font-weight:800;color:var(--navy);letter-spacing:-.04em;line-height:.92}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 span b{display:block;font-weight:800;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 span:nth-child(2) b{animation-delay:.12s;color:var(--blue)}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+.role{font:600 clamp(1.25rem,2.2vw,1.65rem)/1.3 'Bricolage Grotesque',system-ui,sans-serif;color:var(--ink);margin:26px 0 12px}
+.hero p.in{max-width:48ch;color:var(--mut)}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.photo{position:relative;justify-self:end;width:min(400px,100%);margin:0}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--blue);border-radius:34px}
+.frame{position:relative;z-index:1;border-radius:32px;overflow:hidden;background:#000;aspect-ratio:4/5;max-height:66vh;box-shadow:0 30px 60px -20px rgba(10,36,99,.45)}
+.frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+.badge{position:absolute;z-index:2;left:-26px;bottom:34px;background:#fff;border-radius:18px;padding:13px 20px;box-shadow:0 14px 34px rgba(10,36,99,.2);font-weight:700;line-height:1.3}
+.badge small{display:block;color:var(--mut);font-weight:500;font-size:.85rem}
+.strip{border-block:1px solid rgba(10,36,99,.12);background:#fff}
+.strip ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.strip li{padding:26px 24px;font:700 1.1rem 'Bricolage Grotesque',system-ui,sans-serif;color:var(--navy);border-left:1px solid rgba(10,36,99,.12)}
+.strip li:first-child{border-left:0}
+.strip li small{display:block;font:400 .88rem 'DM Sans',sans-serif;color:var(--mut);margin-top:2px}
+/* about */
+.about{background:var(--navy);color:#DCE6FF;border-radius:var(--r) var(--r) 0 0}
+.about h2{color:#fff}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px)}
+.about p+p{margin-top:18px}
+.about .big{font:500 clamp(1.4rem,2.6vw,2rem)/1.3 'Bricolage Grotesque',system-ui,sans-serif;color:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.2)}
+.facts b{display:block;font:800 1.5rem 'Bricolage Grotesque',system-ui,sans-serif;color:#fff}
+.facts span{font-size:.9rem;opacity:.8}
+/* work */
+.sub{color:var(--mut);max-width:56ch;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.t{position:relative;min-height:300px;padding:28px;border-radius:var(--r);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;color:#fff;isolation:isolate;transition:transform .35s}
+.t:hover{transform:translateY(-6px)}
+.t h3{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:800}
+.t small{font-weight:700;letter-spacing:.06em;font-size:.78rem;opacity:.85}
+.t p{font-size:.95rem;max-width:34ch;opacity:.9;margin-top:10px}
+.t.a{grid-column:span 4;background:#0A0A0A;background:linear-gradient(135deg,#111 0%,#2a2a2a 100%)}
+.t.a h3{font-weight:500;font-style:normal;letter-spacing:.18em;font-size:clamp(1.8rem,4vw,3.2rem)}
+.t.a::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border:1px solid #d9c9a3;border-radius:50%;z-index:-1}
+.t.b{grid-column:span 2;background:var(--blue)}
+.t.b::after{content:"";position:absolute;right:-30px;bottom:-30px;width:150px;height:150px;background:#fff;opacity:.18;transform:rotate(18deg);z-index:-1}
+.t.c{grid-column:span 2;background:linear-gradient(180deg,#1b1030,#6a2b5c)}
+.t.c h3{font-weight:500;letter-spacing:.04em}
+.t.d{grid-column:span 4;background:#0f1b2d;font-family:'DM Sans',sans-serif}
+.t.d h3{font-family:ui-monospace,Menlo,monospace;font-weight:700;letter-spacing:-.04em}
+.t.d::after{content:"SELECT * FROM ideas;\A print('hello')\A<div class='design'>";white-space:pre;position:absolute;right:28px;top:26px;font:.85rem/1.8 ui-monospace,Menlo,monospace;color:#6fa3ff;opacity:.55;z-index:-1}
+.t.e{grid-column:span 6;min-height:220px;background:linear-gradient(100deg,#FFD23F 0%,#FF7A18 100%);color:#14213D}
+.note{margin-top:20px;color:var(--mut);font-size:.92rem}
+/* skills */
+.skills{background:#fff}
+.sk{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--paper);border-radius:var(--r);padding:clamp(24px,4vw,40px)}
+.card.dark{background:var(--sky)}
+.card h3{font-size:1.5rem;color:var(--navy);margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0}
+.chips li{padding:10px 18px;border-radius:999px;background:#fff;font-weight:500;border:1px solid rgba(10,36,99,.12)}
+.card.dark .chips li{background:transparent;border-color:var(--navy)}
+/* exp + edu */
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+.job{background:var(--navy);color:#DCE6FF;border-radius:var(--r);padding:clamp(28px,4vw,48px)}
+.job h3{color:#fff;font-size:2rem}
+.job .co{display:flex;gap:12px;align-items:center;margin:10px 0 22px;font-weight:700;color:#9DB8FF}
+.job .co span{background:rgba(255,255,255,.12);padding:3px 12px;border-radius:999px;font-size:.85rem}
+.job ul{padding-left:20px}.job li{margin-bottom:10px}
+.edu{background:var(--sky);border-radius:var(--r);padding:clamp(28px,4vw,48px)}
+.edu h3{font-size:1.9rem;color:var(--navy)}
+.edu .st{display:inline-block;margin:14px 0;padding:4px 14px;border-radius:999px;background:var(--navy);color:#fff;font-size:.85rem;font-weight:700}
+/* contact */
+.contact{background:var(--navy);color:#fff;border-radius:var(--r) var(--r) 0 0;text-align:center}
+.contact h2{color:#fff;font-size:clamp(2.6rem,8vw,6.4rem);max-width:12ch;margin:0 auto 24px}
+.contact p{color:#BFD0FF;max-width:48ch;margin:0 auto 36px}
+.contact .cta{justify-content:center}
+.contact .btn{border-color:#fff}
+.contact .btn.fill{background:#fff;color:var(--navy)}
+.contact .btn.fill:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
+.contact .btn.line{color:#fff}.contact .btn.line:hover{background:#fff;color:var(--navy)}
+.info{margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.2);display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;color:#BFD0FF;font-size:.95rem}
+footer{background:var(--navy);color:#8FA6DD;text-align:center;padding:0 0 32px;font-size:.88rem}
+/* reveal (one-time, scroll) */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
+@media(max-width:860px){
+.links{position:fixed;inset:68px 0 auto;background:var(--paper);flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 24px;border-bottom:1px solid rgba(10,36,99,.1);transform:translateY(-130%);transition:transform .3s}
+.links.open{transform:none}.links a{padding:14px 0;font-size:1.1rem}.links .cv{text-align:center;margin-top:10px}
+.burger{display:block}
+.hero .wrap,.about .wrap,.sk,.two{grid-template-columns:1fr}
+.photo{justify-self:center;order:-1;width:min(320px,80%)}.badge{left:-12px}
+.hero{padding-top:100px;min-height:0}.strip ul{grid-template-columns:1fr 1fr}.strip li:nth-child(3){border-left:0}.strip li:nth-child(n+3){border-top:1px solid rgba(10,36,99,.12)}
+.t.a,.t.d,.t.b,.t.c{grid-column:span 6}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#top" aria-label="Muhammad Arham, home">MA<i>.</i></a>
+<button class="burger" aria-expanded="false" aria-controls="links">Menu</button>
+<div class="links" id="links">
+<a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+<a class="cv" href="assets/cv.pdf" download="Muhammad-Arham-CV.pdf">Download CV</a>
+</div></nav></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<p class="tag"><i></i>Available for freelance work</p>
+<h1 aria-label="Muhammad Arham"><span><b>Muhammad</b></span><span><b>Arham</b></span></h1>
+<p class="role">Graphic designer in Karachi, designing ideas into visual stories.</p>
+<p class="in">I make social media posts, banners, thumbnails and posters with clean layouts, clear hierarchy and quick revisions.</p>
+<div class="cta">
+<a class="btn fill" href="#work">See my work</a>
+<a class="btn line" href="assets/cv.pdf" download="Muhammad-Arham-CV.pdf">Download CV</a>
+</div></div>
+<figure class="photo">
+<div class="frame"><img src="assets/images/arham-portrait.jpg" alt="Portrait of Muhammad Arham wearing a navy cap and a striped shirt" width="900" height="1060" fetchpriority="high"></div>
+<figcaption class="badge">Muhammad Arham<small>Graphic Designer, Karachi</small></figcaption>
+</figure></div></section>
+<div class="strip"><ul class="wrap">
+<li>Social media<small>Posts and campaigns</small></li><li>Banners<small>Web and promotions</small></li><li>Thumbnails<small>Made to be noticed</small></li><li>Posters<small>Print and digital</small></li>
+</ul></div>
+
+<section class="about" id="about"><div class="wrap">
+<div class="rv"><h2>About</h2><p class="big">I'm a motivated, creative designer with a strong interest in visual communication, branding and digital design.</p></div>
+<div class="rv"><p>I'm currently completing Class 10 while building real design experience through freelance work. Every project starts with the client's requirements, then moves through clean layouts, a clear hierarchy and thoughtful revisions based on feedback.</p>
+<p>Alongside design, I'm learning website scripting, SQL and Python, so my work can grow from visuals into the digital side too.</p>
+<div class="facts"><div><b>Design</b><span>Core focus</span></div><div><b>Web + Data</b><span>Learning now</span></div><div><b>Freelance</b><span>Ongoing</span></div></div></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2 class="rv">Selected concepts</h2>
+<p class="sub rv">Five concept pieces that show my visual direction. They are portfolio concepts, not finished client projects.</p>
+<div class="grid">
+<article class="t a rv"><small>BRAND IDENTITY</small><div><h3>NOIR</h3><p>A luxury identity concept with editorial type, refined spacing and a monochrome palette.</p></div></article>
+<article class="t b rv"><small>SOCIAL MEDIA</small><div><h3>Urban Form</h3><p>Bold type and geometric shapes for a campaign feed.</p></div></article>
+<article class="t c rv"><small>POSTER</small><div><h3>After Dark</h3><p>Dramatic scale and negative space.</p></div></article>
+<article class="t d rv"><small>DIGITAL</small><div><h3>Code Studio</h3><p>Where visual design meets website scripting, SQL and Python.</p></div></article>
+<article class="t e rv"><small>THUMBNAIL</small><div><h3>Frame 01</h3><p>High-impact thumbnail art with strong hierarchy, built to be recognised at a glance.</p></div></article>
+</div>
+<p class="note rv">Want something like this for your brand? <a href="#contact"><b>Get in touch</b></a>.</p>
+</div></section>
+
+<section class="skills" id="skills"><div class="wrap">
+<h2 class="rv">Skills</h2>
+<div class="sk">
+<div class="card rv"><h3>Design</h3><ul class="chips"><li>Graphic Design</li><li>Social Media Design</li><li>Banner &amp; Poster Design</li><li>Thumbnail Design</li><li>Creative Layouts</li></ul></div>
+<div class="card dark rv"><h3>Learning</h3><ul class="chips"><li>Website Scripting</li><li>SQL</li><li>Python</li></ul></div>
+</div></div></section>
+
+<section id="experience"><div class="wrap">
+<h2 class="rv">Experience &amp; education</h2>
+<div class="two">
+<article class="job rv"><h3>Graphic Designer</h3><div class="co">Freelance <span>Ongoing</span></div>
+<ul><li>Create social media posts, banners, thumbnails and promotional graphics.</li><li>Develop clean, visually appealing layouts based on client requirements.</li><li>Communicate with clients and revise designs according to feedback.</li></ul></article>
+<article class="edu rv"><h3>Class 10 / Matric</h3><span class="st">In progress</span><p>Private School<br>Sindh Board</p></article>
+</div></div></section>
+</main>
+
+<section class="contact" id="contact"><div class="wrap rv">
+<h2>Let's make something good.</h2>
+<p>Have a design project in mind? Send a message and I'll reply with questions or a plan.</p>
+<div class="cta">
+<a class="btn fill" href="mailto:shabbir1234567678@gmail.com">Email me</a>
+<a class="btn line" href="https://wa.me/923402475783" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn line" href="assets/cv.pdf" download="Muhammad-Arham-CV.pdf">Download CV</a>
+</div>
+<div class="info"><a href="tel:+923402475783">+92 340 2475783</a><a href="mailto:shabbir1234567678@gmail.com">shabbir1234567678@gmail.com</a><span>Karachi, Sindh, Pakistan</span></div>
+</div></section>
+<footer>© 2026 Muhammad Arham</footer>
+
+<script>
+const b=document.querySelector('.burger'),l=document.getElementById('links');
+b.onclick=()=>{const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)};
+l.querySelectorAll('a').forEach(a=>a.onclick=()=>{l.classList.remove('open');b.setAttribute('aria-expanded',false)});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(n=>io.observe(n));
+</script>
+</body></html>
